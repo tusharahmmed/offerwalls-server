@@ -1,0 +1,16 @@
+# Global defaults
+* text=auto
+
+# Force LF for specific text files
+*.json text eol=lf
+.husky/* text eol=lf
+*.sh text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+
+# Explicitly mark binary files to avoid corruption
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.pdf binary
